@@ -56,14 +56,14 @@ class Listing(models.Model):
         return img.image.url if img and img.image else None
 
 
-# class ListingImage(models.Model):
-#     listing = models.ForeignKey(Listing, related_name="images", on_delete=models.CASCADE)
-#     image = models.ImageField(upload_to="listings/%Y/%m/%d/", blank=True, null=True)
-#     caption = models.CharField(max_length=255, blank=True)
-#     order = models.PositiveSmallIntegerField(default=0)
+class ListingImage(models.Model):
+    listing = models.ForeignKey(Listing, related_name="images", on_delete=models.CASCADE)
+    image = models.ImageField(upload_to="media/listings/%Y/%m/%d/", blank=True, null=True)
+    caption = models.CharField(max_length=255, blank=True)
+    order = models.PositiveSmallIntegerField(default=0)
 
-#     class Meta:
-#         ordering = ["order"]
+    class Meta:
+        ordering = ["order"]
 
-#     def __str__(self):
-#         return self.caption or f"Image for {self.listing_id}"
+    def __str__(self):
+        return self.caption or f"Image for {self.listing_id}"

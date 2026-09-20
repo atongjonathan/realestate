@@ -1,4 +1,6 @@
-from django.shortcuts import render
+from django.shortcuts import get_object_or_404, render
+
+from app.models import Listing
 
 
 menu_items = [
@@ -72,3 +74,17 @@ def find_properties(request):
         "title": "Find Properties - Popote Listings"
     }
     return render(request, "app/find_properties.html", context)
+
+
+
+def listing_detail(request, pk):
+    listing = get_object_or_404(
+        Listing.objects.prefetch_related("images"),
+        pk=pk,
+    )
+
+    return render(
+        request,
+        "app/listing_detail.html",
+        {"listing": listing},
+    )
