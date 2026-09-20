@@ -1,6 +1,6 @@
 {% extends "app/layout.html" %}
 {% block content %}
-
+{% load humanize %}
 
 <div class="elementor-element elementor-element-b76fb0e e-con-full e-flex e-con e-parent e-lazyloaded" data-id="b76fb0e"
     data-element_type="container" data-e-type="container">
@@ -177,147 +177,50 @@
                     </div>
                 </div>
             </div>
-            <div class="elementor-element elementor-element-1bb2b83 e-con-full e-flex e-con e-child" data-id="1bb2b83"
-                data-element_type="container" data-e-type="container">
-                <div class="elementor-element elementor-element-6b3eb03 e-con-full e-flex e-con e-child"
-                    data-id="6b3eb03" data-element_type="container" data-e-type="container">
-                    <div class="elementor-element elementor-element-453e6a6 elementor-widget elementor-widget-image"
-                        data-id="453e6a6" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="image.default">
-                        <div class="elementor-widget-container">
-                            <img fetchpriority="high" decoding="async" width="590" height="350"
-                                src="https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-01.jpg"
-                                class="attachment-large size-large wp-image-287" alt=""
-                                srcset="https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-01.jpg 590w, https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-01-300x178.jpg 300w, https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-01-400x237.jpg 400w"
-                                sizes="(max-width: 590px) 100vw, 590px">
-                        </div>
-                    </div>
-                    <div class="elementor-element elementor-element-c6231e8 elementor-widget elementor-widget-heading"
-                        data-id="c6231e8" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="heading.default">
-                        <div class="elementor-widget-container">
-                            <h6 class="elementor-heading-title elementor-size-default">
-                                Apartment - Queens</h6>
-                        </div>
-                    </div>
-                    <div class="elementor-element elementor-element-2ad838d elementor-widget elementor-widget-image-box"
-                        data-id="2ad838d" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="image-box.default">
-                        <div class="elementor-widget-container">
-                            <div class="elementor-image-box-wrapper">
-                                <div class="elementor-image-box-content">
-                                    <h5 class="elementor-image-box-title">Modern
-                                        Stylish Apartment</h5>
-                                    <p class="elementor-image-box-description">
-                                        Discover the epitome of contemporary living
-                                        in our sleek and chic modern stylish
-                                        apartments.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="elementor-element elementor-element-028d0dd elementor-widget elementor-widget-heading"
-                        data-id="028d0dd" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="heading.default">
-                        <div class="elementor-widget-container">
-                            <p class="elementor-heading-title elementor-size-default">
-                                $150,000</p>
-                        </div>
-                    </div>
+           <div class="elementor-element elementor-element-1bb2b83 e-con-full e-flex e-con e-child properties-grid" data-id="1bb2b83"
+        data-element_type="container" data-e-type="container">
+         {% for listing in listings %}
+        <div class="elementor-element elementor-element-6b3eb03 e-con-full e-flex e-con e-child property-card" data-id="6b3eb03" onclick="window.location.href='{% url 'listing_detail' listing.id %}'"
+            data-element_type="container" data-e-type="container">
+            <div class="elementor-element elementor-element-453e6a6 elementor-widget elementor-widget-image"
+                data-id="453e6a6" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+                <div class="elementor-widget-container">
+                    <img fetchpriority="high" decoding="async" width="590" height="350"
+                        src="{{ listing.main_image }}"
+                        class="attachment-large size-large wp-image-287" alt=""
+                        sizes="(max-width: 590px) 100vw, 590px">
                 </div>
-                <div class="elementor-element elementor-element-780251f e-con-full e-flex e-con e-child"
-                    data-id="780251f" data-element_type="container" data-e-type="container">
-                    <div class="elementor-element elementor-element-308b2bf elementor-widget elementor-widget-image"
-                        data-id="308b2bf" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="image.default">
-                        <div class="elementor-widget-container">
-                            <img decoding="async" width="590" height="350"
-                                src="https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-02.jpg"
-                                class="attachment-large size-large wp-image-288" alt=""
-                                srcset="https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-02.jpg 590w, https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-02-300x178.jpg 300w, https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-02-400x237.jpg 400w"
-                                sizes="(max-width: 590px) 100vw, 590px">
-                        </div>
-                    </div>
-                    <div class="elementor-element elementor-element-6767905 elementor-widget elementor-widget-heading"
-                        data-id="6767905" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="heading.default">
-                        <div class="elementor-widget-container">
-                            <h6 class="elementor-heading-title elementor-size-default">
-                                Apartment - Queens</h6>
-                        </div>
-                    </div>
-                    <div class="elementor-element elementor-element-5275420 elementor-widget elementor-widget-image-box"
-                        data-id="5275420" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="image-box.default">
-                        <div class="elementor-widget-container">
-                            <div class="elementor-image-box-wrapper">
-                                <div class="elementor-image-box-content">
-                                    <h5 class="elementor-image-box-title">
-                                        Contemporary Apartments</h5>
-                                    <p class="elementor-image-box-description">
-                                        Experience the perfect blend of
-                                        sophistication and urban living in our
-                                        cutting-edge contemporary apartments.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="elementor-element elementor-element-7fc28e9 elementor-widget elementor-widget-heading"
-                        data-id="7fc28e9" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="heading.default">
-                        <div class="elementor-widget-container">
-                            <p class="elementor-heading-title elementor-size-default">
-                                $150,000</p>
-                        </div>
-                    </div>
+            </div>
+            <div class="elementor-element elementor-element-c6231e8 elementor-widget elementor-widget-heading"
+                data-id="c6231e8" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+                <div class="elementor-widget-container">
+                    <h6 class="elementor-heading-title elementor-size-default">
+                        {{ listing.property_type|capfirst }} - {{ listing.location }}</h6>
                 </div>
-                <div class="elementor-element elementor-element-bcdacee e-con-full e-flex e-con e-child"
-                    data-id="bcdacee" data-element_type="container" data-e-type="container">
-                    <div class="elementor-element elementor-element-261ed05 elementor-widget elementor-widget-image"
-                        data-id="261ed05" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="image.default">
-                        <div class="elementor-widget-container">
-                            <img decoding="async" width="590" height="350"
-                                src="https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-03.jpg"
-                                class="attachment-large size-large wp-image-289" alt=""
-                                srcset="https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-03.jpg 590w, https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-03-300x178.jpg 300w, https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-03-400x237.jpg 400w"
-                                sizes="(max-width: 590px) 100vw, 590px">
-                        </div>
-                    </div>
-                    <div class="elementor-element elementor-element-d245c09 elementor-widget elementor-widget-heading"
-                        data-id="d245c09" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="heading.default">
-                        <div class="elementor-widget-container">
-                            <h6 class="elementor-heading-title elementor-size-default">
-                                Apartment - Queens</h6>
-                        </div>
-                    </div>
-                    <div class="elementor-element elementor-element-67b5672 elementor-widget elementor-widget-image-box"
-                        data-id="67b5672" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="image-box.default">
-                        <div class="elementor-widget-container">
-                            <div class="elementor-image-box-wrapper">
-                                <div class="elementor-image-box-content">
-                                    <h5 class="elementor-image-box-title">Suburban
-                                        Single-Family Homes</h5>
-                                    <p class="elementor-image-box-description">
-                                        Embrace the idyllic charm and tranquility of
-                                        suburban living in our spacious and
-                                        welcoming single-family homes.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="elementor-element elementor-element-d8901ad elementor-widget elementor-widget-heading"
-                        data-id="d8901ad" data-element_type="widget" data-e-type="widget"
-                        data-widget_type="heading.default">
-                        <div class="elementor-widget-container">
-                            <p class="elementor-heading-title elementor-size-default">
-                                $150,000</p>
+            </div>
+            <div class="elementor-element elementor-element-2ad838d elementor-widget elementor-widget-image-box"
+                data-id="2ad838d" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+                <div class="elementor-widget-container">
+                    <div class="elementor-image-box-wrapper">
+                        <div class="elementor-image-box-content">
+                            <h5 class="elementor-image-box-title">{{ listing.title }}</h5>
+                            <p class="elementor-image-box-description">
+                                {{ listing.preview_description }}
+                            </p>
                         </div>
                     </div>
                 </div>
             </div>
+            <div class="elementor-element elementor-element-028d0dd elementor-widget elementor-widget-heading"
+                data-id="028d0dd" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+                <div class="elementor-widget-container">
+                    <p class="elementor-heading-title elementor-size-default">
+                        Kshs. {{ listing.price|floatformat:0|intcomma }}</p>
+                </div>
+            </div>
+        </div>
+        {% endfor %}
+    </div>
         </div>
     </div>
 </div>

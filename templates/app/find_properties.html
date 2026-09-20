@@ -1,6 +1,7 @@
 {% extends "app/layout.html" %}
 {% block content %}
 {% load static %}
+{% load humanize %}
 <link rel="stylesheet" href="{% static 'css/post-9.css' %}">
 
 <style>
@@ -47,7 +48,6 @@
         border: 1px solid #ddd;
         border-radius: 4px;
         font-size: 13px;
-        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
         transition: border-color 0.3s, box-shadow 0.3s;
         box-sizing: border-box;
         background-color: white;
@@ -143,25 +143,22 @@
     }
 
     .properties-grid {
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
-        gap: 40px;
-        padding: 40px 20px;
-        max-width: 1400px;
-        margin: 0 auto;
+
+               padding: 50px;
+
     }
 
     .property-card {
-        background: white;
         border-radius: 4px;
-        overflow: hidden;
+        /* overflow: hidden;
         box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-        transition: transform 0.3s, box-shadow 0.3s;
+        transition: transform 0.3s, box-shadow 0.3s; */
+        cursor: pointer;
     }
 
     .property-card:hover {
         transform: translateY(-4px);
-        box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12);
+        /* box-shadow: 0 4px 16px rgba(0, 0, 0, 0.12); */
     }
 
     .property-image-wrapper {
@@ -266,10 +263,11 @@
 </style>
 
 <!-- Filter Section -->
+{% comment %}
 <div class="filter-section">
     <div class="filter-wrapper">
         <h3 class="filter-title">Search Properties</h3>
-        
+
         <form id="property-filter-form" class="filter-form">
             <!-- Search by Keyword -->
             <div class="form-group">
@@ -342,6 +340,7 @@
         </div>
     </div>
 </div>
+{% endcomment %}
 
 <!-- Properties Section -->
 <div class="properties-container">
@@ -349,116 +348,75 @@
         <h2>Available Properties</h2>
         <div class="properties-divider"></div>
     </div>
-    
+
     <div id="no-results-message" class="no-results" style="display: none;">
         <p>No properties found matching your criteria. Please try adjusting your filters.</p>
     </div>
 
-    <div class="properties-grid" id="properties-grid">
-        <!-- Property Card 1 -->
-         
-        <div class="property-card" data-property='{"type": "apartment", "price": 150000, "location": "queens"}'>
-            <div class="property-image-wrapper">
-                <img src="https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-01.jpg" alt="Modern Stylish Apartment" class="property-image">
-            </div>
-            <div class="property-location">Apartment - Queens</div>
-            <div class="property-content">
-                <h3 class="property-title">Modern Stylish Apartment</h3>
-                <p class="property-description">Discover the epitome of contemporary living in our sleek and chic modern stylish apartments.</p>
-                <div class="property-price">$150,000</div>
-                <button class="property-btn">View Details</button>
-            </div>
-        </div>
-        
 
-        <!-- Property Card 2 -->
-        <div class="property-card" data-property='{"type": "apartment", "price": 180000, "location": "brooklyn"}'>
-            <div class="property-image-wrapper">
-                <img src="https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-02.jpg" alt="Contemporary Apartments" class="property-image">
+    <div class="elementor-element elementor-element-1bb2b83 e-con-full e-flex e-con e-child properties-grid" data-id="1bb2b83"
+        data-element_type="container" data-e-type="container">
+         {% for listing in listings %}
+        <div class="elementor-element elementor-element-6b3eb03 e-con-full e-flex e-con e-child property-card" data-id="6b3eb03" onclick="window.location.href='{% url 'listing_detail' listing.id %}'"
+            data-element_type="container" data-e-type="container">
+            <div class="elementor-element elementor-element-453e6a6 elementor-widget elementor-widget-image"
+                data-id="453e6a6" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
+                <div class="elementor-widget-container">
+                    <img fetchpriority="high" decoding="async" width="590" height="350"
+                        src="{{ listing.main_image }}"
+                        class="attachment-large size-large wp-image-287" alt=""
+                        sizes="(max-width: 590px) 100vw, 590px">
+                </div>
             </div>
-            <div class="property-location">Apartment - Brooklyn</div>
-            <div class="property-content">
-                <h3 class="property-title">Contemporary Apartments</h3>
-                <p class="property-description">Experience the perfect blend of sophistication and urban living in our cutting-edge contemporary apartments.</p>
-                <div class="property-price">$180,000</div>
-                <button class="property-btn">View Details</button>
+            <div class="elementor-element elementor-element-c6231e8 elementor-widget elementor-widget-heading"
+                data-id="c6231e8" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+                <div class="elementor-widget-container">
+                    <h6 class="elementor-heading-title elementor-size-default">
+                        {{ listing.property_type|capfirst }} - {{ listing.location }}</h6>
+                </div>
             </div>
-        </div>
-
-        <!-- Property Card 3 -->
-        <div class="property-card" data-property='{"type": "house", "price": 350000, "location": "manhattan"}'>
-            <div class="property-image-wrapper">
-                <img src="https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-03.jpg" alt="Suburban Single-Family Homes" class="property-image">
+            <div class="elementor-element elementor-element-2ad838d elementor-widget elementor-widget-image-box"
+                data-id="2ad838d" data-element_type="widget" data-e-type="widget" data-widget_type="image-box.default">
+                <div class="elementor-widget-container">
+                    <div class="elementor-image-box-wrapper">
+                        <div class="elementor-image-box-content">
+                            <h5 class="elementor-image-box-title">{{ listing.title }}</h5>
+                            <p class="elementor-image-box-description">
+                                {{ listing.preview_description }}
+                            </p>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="property-location">House - Manhattan</div>
-            <div class="property-content">
-                <h3 class="property-title">Suburban Single-Family Homes</h3>
-                <p class="property-description">Embrace the idyllic charm and tranquility of suburban living in our spacious and welcoming single-family homes.</p>
-                <div class="property-price">$350,000</div>
-                <button class="property-btn">View Details</button>
-            </div>
-        </div>
-
-        <!-- Property Card 4 -->
-        <div class="property-card" data-property='{"type": "luxury", "price": 500000, "location": "manhattan"}'>
-            <div class="property-image-wrapper">
-                <img src="https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-04.jpg" alt="Luxury Estates" class="property-image">
-            </div>
-            <div class="property-location">Luxury - Manhattan</div>
-            <div class="property-content">
-                <h3 class="property-title">Luxury Estates</h3>
-                <p class="property-description">Experience opulence and sophistication with our exclusive collection of luxury estate properties.</p>
-                <div class="property-price">$500,000</div>
-                <button class="property-btn">View Details</button>
-            </div>
-        </div>
-
-        <!-- Property Card 5 -->
-        <div class="property-card" data-property='{"type": "townhouse", "price": 220000, "location": "queens"}'>
-            <div class="property-image-wrapper">
-                <img src="https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-05.jpg" alt="Townhouses" class="property-image">
-            </div>
-            <div class="property-location">Townhouse - Queens</div>
-            <div class="property-content">
-                <h3 class="property-title">Townhouses</h3>
-                <p class="property-description">Enjoy modern living and convenience with our stylish and well-designed townhouse residences.</p>
-                <div class="property-price">$220,000</div>
-                <button class="property-btn">View Details</button>
+            <div class="elementor-element elementor-element-028d0dd elementor-widget elementor-widget-heading"
+                data-id="028d0dd" data-element_type="widget" data-e-type="widget" data-widget_type="heading.default">
+                <div class="elementor-widget-container">
+                    <p class="elementor-heading-title elementor-size-default">
+                        Kshs. {{ listing.price|floatformat:0|intcomma }}</p>
+                </div>
             </div>
         </div>
-
-        <!-- Property Card 6 -->
-        <div class="property-card" data-property='{"type": "vacation", "price": 125000, "location": "bronx"}'>
-            <div class="property-image-wrapper">
-                <img src="https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/feature-06.jpg" alt="Vacation Homes" class="property-image">
-            </div>
-            <div class="property-location">Vacation Home - Bronx</div>
-            <div class="property-content">
-                <h3 class="property-title">Vacation Homes</h3>
-                <p class="property-description">Find your ideal getaway with our range of vacation homes, perfect for relaxation and creating lasting memories.</p>
-                <div class="property-price">$125,000</div>
-                <button class="property-btn">View Details</button>
-            </div>
-        </div>
+        {% endfor %}
     </div>
+
 </div>
 
 <!-- Filter Functionality Script -->
 <script>
-    document.addEventListener('DOMContentLoaded', function() {
+    document.addEventListener('DOMContentLoaded', function () {
         const searchBtn = document.getElementById('search-btn');
         const resetBtn = document.getElementById('reset-btn');
         const searchForm = document.getElementById('property-filter-form');
         const resultsInfo = document.getElementById('results-info');
         const noResultsMessage = document.getElementById('no-results-message');
 
-        searchBtn.addEventListener('click', function() {
+        searchBtn.addEventListener('click', function () {
             const filters = getFilterValues();
             applyFilters(filters);
             displayResultsInfo();
         });
 
-        resetBtn.addEventListener('click', function() {
+        resetBtn.addEventListener('click', function () {
             searchForm.reset();
             resultsInfo.classList.remove('show');
             noResultsMessage.style.display = 'none';
@@ -466,7 +424,7 @@
             allProperties.forEach(prop => prop.style.display = '');
         });
 
-        searchForm.addEventListener('keypress', function(e) {
+        searchForm.addEventListener('keypress', function (e) {
             if (e.key === 'Enter') {
                 e.preventDefault();
                 searchBtn.click();

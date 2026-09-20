@@ -1,3 +1,5 @@
+from turtle import title
+
 from django.shortcuts import get_object_or_404, render
 
 from app.models import Listing
@@ -14,13 +16,14 @@ menu_items = [
 
 # Create your views here.
 def index(request):
-
+    listings = Listing.objects.prefetch_related("images").all()[:3]
     context = {
         "menu_items": menu_items,
         "page_title": "Discover Your Dream Home with Us",
         "page_subtitle": "Find the Perfect Property for Your Lifestyle",
         "hero_image": "https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/hero-bg.jpg",
-        "title": "Home - Popote Listings"
+        "title": "Home - Popote Listings",
+        "listings": listings,
     }
     return render(request, "app/index.html", context)
 
@@ -46,12 +49,14 @@ def services(request):
     return render(request, "app/services.html", context)
 
 def properties(request):
+    listings = Listing.objects.prefetch_related("images").all()
     context = {
         "menu_items": menu_items,
         "page_title": "Properties",
         "page_subtitle": "Looking to Buy, Sell, Rent, Invest or Manage?",
         "hero_image": "https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/properties-bg.jpg",
-        "title": "Properties - Popote Listings"
+        "title": "Properties - Popote Listings",
+        "listings": listings,
     }
     return render(request, "app/properties.html", context)
 
@@ -66,12 +71,14 @@ def contact(request):
     }
     return render(request, "app/contact.html", context)
 def find_properties(request):
+    listings = Listing.objects.prefetch_related("images").all()
     context = {
         "menu_items": menu_items,
         "page_title": "Find Your Property",
         "page_subtitle": "Search and Filter Through Our Listings",
         "hero_image": "https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/properties-bg.jpg",
-        "title": "Find Properties - Popote Listings"
+        "title": "Find Properties - Popote Listings",
+        "listings": listings,
     }
     return render(request, "app/find_properties.html", context)
 
@@ -83,8 +90,30 @@ def listing_detail(request, pk):
         pk=pk,
     )
 
+    gallery_images = []
+
+    # Main image comes first
+    if listing.main_image:
+        gallery_images.append({
+            "url": listing.main_image,
+            "alt": listing.title,
+        })
+
+    # Then add the additional property images
+    for image in listing.images.all()[1:]:
+        if image.image:
+            gallery_images.append({
+                "url": image.image.url,
+                "alt": image.caption or listing.title,
+            })
+
     return render(
         request,
         "app/listing_detail.html",
-        {"listing": listing},
+        {
+            "listing": listing,
+            "gallery_images": gallery_images,
+            "menu_items": menu_items,
+            "title": f"{listing.title} - Popote Listings",
+        },
     )

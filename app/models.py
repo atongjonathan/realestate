@@ -16,6 +16,7 @@ class Listing(models.Model):
     ]
 
     title = models.CharField(max_length=255)
+    preview_description = models.TextField(blank=True, null=True, help_text="Short description for listing previews")
     description = models.TextField(blank=True)
     location = models.CharField(max_length=255, blank=True)
 

@@ -355,7 +355,8 @@
                         </div>
                     </div>
                 </div>
-            </div> <!-- Main Header Bar Wrap -->
+            </div>
+            <!-- Main Header Bar Wrap -->
             <div id="ast-mobile-header" class="ast-mobile-header-wrap " data-type="dropdown">
                 <div class="ast-main-header-wrap main-header-bar-wrap">
                     <div class="ast-primary-header-bar ast-primary-header main-header-bar site-primary-header-wrap site-header-focus-item ast-builder-grid-row-layout-default ast-builder-grid-row-tablet-layout-default ast-builder-grid-row-mobile-layout-default"
@@ -469,6 +470,8 @@
                             <div class="entry-content clear" itemprop="text">
                                 <div data-elementor-type="wp-page" data-elementor-id="15"
                                     class="elementor  elementor-6 elementor-9 elementor-11 elementor-13 elementor-15 elementor-17">
+                                    {% if request.resolver_match.url_name != 'listing_detail' %}
+
                                     <div class="elementor-element elementor-element-aa9c7f8 e-con-full e-flex e-con e-parent e-lazyloaded"
                                         data-id="aa9c7f8" data-element_type="container" data-e-type="container">
                                         <div class="elementor-element elementor-element-cc057ce e-flex e-con-boxed e-con e-child"
@@ -515,6 +518,8 @@
                                             </div>
                                         </div>
                                     </div>
+                                    {% endif %}
+
                                     {% block content %}
                                     {% endblock %}
                                 </div>
@@ -691,7 +696,9 @@
 
             </div>
         </footer><!-- #colophon -->
-    </div><!-- #page -->
+    </div>
+
+    <!-- #page -->
     <script type="speculationrules">
 {"prefetch":[{"source":"document","where":{"and":[{"href_matches":"/real-estate-company-04/*"},{"not":{"href_matches":["/real-estate-company-04/wp-*.php","/real-estate-company-04/wp-admin/*","/real-estate-company-04/wp-content/uploads/sites/1484/*","/real-estate-company-04/wp-content/*","/real-estate-company-04/wp-content/plugins/*","/real-estate-company-04/wp-content/themes/astra/*","/real-estate-company-04/*\\?(.+)"]}},{"not":{"selector_matches":"a[rel~=\"nofollow\"]"}},{"not":{"selector_matches":".no-prefetch, .no-prefetch a"}}]},"eagerness":"conservative"}]}
 </script>
@@ -782,6 +789,7 @@
                 <path d="M57.5,38.193l12.5,12.5l12.5-12.5l-2.5-2.5l-10,10l-10-10L57.5,38.193z"></path>
             </svg></span> <span class="screen-reader-text">Scroll to Top</span>
     </div>
+
 
     <script>
         const lazyloadRunObserver = () => {
