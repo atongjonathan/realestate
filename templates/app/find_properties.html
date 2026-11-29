@@ -144,7 +144,7 @@
 
     .properties-grid {
 
-               padding: 50px;
+        padding: 50px;
 
     }
 
@@ -263,33 +263,39 @@
 </style>
 
 <!-- Filter Section -->
-{% comment %}
 <div class="filter-section">
     <div class="filter-wrapper">
         <h3 class="filter-title">Search Properties</h3>
 
-        <form id="property-filter-form" class="filter-form">
-            <!-- Search by Keyword -->
+<form id="property-filter-form"
+      class="filter-form"
+      method="get"
+      action="{% url 'find_properties' %}#properties">  
+                <!-- Search by Keyword -->
             <div class="form-group">
                 <label for="search-keyword">Search</label>
-                <input type="text" id="search-keyword" name="search" placeholder="Property name or location...">
+                <input type="text" id="search-keyword" name="search" value="{{ request.GET.search|default:'' }}"
+                    placeholder="Property name or location...">
             </div>
 
             <!-- Price Range -->
             <div class="form-group">
                 <label for="price-min">Min Price</label>
-                <input type="number" id="price-min" name="price_min" placeholder="Min price">
+                <input type="number" id="price-min" name="price_min" value="{{ request.GET.price_min|default:'' }}"
+                    placeholder="Min price">
             </div>
 
             <div class="form-group">
                 <label for="price-max">Max Price</label>
-                <input type="number" id="price-max" name="price_max" placeholder="Max price">
+                <input type="number" id="price-max" name="price_max" value="{{ request.GET.price_max|default:'' }}"
+                    placeholder="Max price">
             </div>
 
             <!-- Location -->
             <div class="form-group">
                 <label for="location-filter">Location</label>
-                <input type="text" id="location-filter" name="location" placeholder="City or area...">
+                <input type="text" id="location-filter" name="location" value="{{ request.GET.location|default:'' }}"
+                    placeholder="City or area...">
             </div>
 
             <!-- Property Type -->
@@ -297,11 +303,22 @@
                 <label for="property-type-filter">Type</label>
                 <select id="property-type-filter" name="property_type">
                     <option value="">All Types</option>
-                    <option value="apartment">Apartment</option>
-                    <option value="house">House</option>
-                    <option value="townhouse">Townhouse</option>
-                    <option value="luxury">Luxury</option>
-                    <option value="vacation">Vacation</option>
+
+                    <option value="apartment" {% if request.GET.property_type == "apartment" %}selected{% endif %}>
+                        Apartment
+                    </option>
+                    <option value="villa" {% if request.GET.property_type == "villa" %}selected{% endif %}>
+                        Villa
+                    </option>
+                    <option value="townhouse" {% if request.GET.property_type == "townhouse" %}selected{% endif %}>
+                        Townhouse
+                    </option>
+                    <option value="luxury" {% if request.GET.property_type == "luxury" %}selected{% endif %}>
+                        Luxury
+                    </option>
+                    <option value="other" {% if request.GET.property_type == "other" %}selected{% endif %}>
+                        Other
+                    </option>
                 </select>
             </div>
 
@@ -310,10 +327,10 @@
                 <label for="bedrooms-filter">Bedrooms</label>
                 <select id="bedrooms-filter" name="bedrooms">
                     <option value="">Any</option>
-                    <option value="1">1+</option>
-                    <option value="2">2+</option>
-                    <option value="3">3+</option>
-                    <option value="4">4+</option>
+                    <option value="1" {% if request.GET.bedrooms == "1" %}selected{% endif %}>1+</option>
+                    <option value="2" {% if request.GET.bedrooms == "2" %}selected{% endif %}>2+</option>
+                    <option value="3" {% if request.GET.bedrooms == "3" %}selected{% endif %}>3+</option>
+                    <option value="4" {% if request.GET.bedrooms == "4" %}selected{% endif %}>4+</option>
                 </select>
             </div>
 
@@ -322,28 +339,33 @@
                 <label for="status-filter">Status</label>
                 <select id="status-filter" name="status">
                     <option value="">All Status</option>
-                    <option value="for-sale">For Sale</option>
-                    <option value="for-rent">For Rent</option>
+                    <option value="for-sale" {% if request.GET.status == "for-sale" %}selected{% endif %}>
+                        For Sale
+                    </option>
+                    <option value="for-rent" {% if request.GET.status == "for-rent" %}selected{% endif %}>
+                        For Rent
+                    </option>
                 </select>
             </div>
         </form>
 
         <!-- Filter Buttons -->
         <div class="button-group">
-            <button id="search-btn" type="button" class="search-btn">Search</button>
-            <button id="reset-btn" type="button" class="reset-btn">Clear</button>
+            <button id="search-btn" type="submit" form="property-filter-form" class="search-btn">
+                Search
+            </button>
+            <a href="{{ request.path }}" id="reset-btn" class="reset-btn">Clear</a>
         </div>
 
         <!-- Results Counter -->
-        <div id="results-info" class="results-info">
-            Found <span id="results-count">0</span> properties matching your criteria.
+        <div id="results-info" class="results-info {% if request.GET %}show{% endif %}">
+            Found <span id="results-count">{{ listings|length }}</span> properties matching your criteria.
         </div>
     </div>
 </div>
-{% endcomment %}
 
 <!-- Properties Section -->
-<div class="properties-container">
+<div id="properties" class="properties-container">
     <div class="properties-header">
         <h2>Available Properties</h2>
         <div class="properties-divider"></div>
@@ -354,18 +376,17 @@
     </div>
 
 
-    <div class="elementor-element elementor-element-1bb2b83 e-con-full e-flex e-con e-child properties-grid" data-id="1bb2b83"
-        data-element_type="container" data-e-type="container">
-         {% for listing in listings %}
-        <div class="elementor-element elementor-element-6b3eb03 e-con-full e-flex e-con e-child property-card" data-id="6b3eb03" onclick="window.location.href='{% url 'listing_detail' listing.id %}'"
+    <div class="elementor-element elementor-element-1bb2b83 e-con-full e-flex e-con e-child properties-grid"
+        data-id="1bb2b83" data-element_type="container" data-e-type="container">
+        {% for listing in listings %}
+        <div class="elementor-element elementor-element-6b3eb03 e-con-full e-flex e-con e-child property-card"
+            data-id="6b3eb03" onclick="window.location.href='{% url 'listing_detail' listing.id %}'"
             data-element_type="container" data-e-type="container">
             <div class="elementor-element elementor-element-453e6a6 elementor-widget elementor-widget-image"
                 data-id="453e6a6" data-element_type="widget" data-e-type="widget" data-widget_type="image.default">
                 <div class="elementor-widget-container">
-                    <img fetchpriority="high" decoding="async" width="590" height="350"
-                        src="{{ listing.main_image }}"
-                        class="attachment-large size-large wp-image-287" alt=""
-                        sizes="(max-width: 590px) 100vw, 590px">
+                    <img fetchpriority="high" decoding="async" width="590" height="350" src="{{ listing.main_image }}"
+                        class="attachment-large size-large wp-image-287" alt="" sizes="(max-width: 590px) 100vw, 590px">
                 </div>
             </div>
             <div class="elementor-element elementor-element-c6231e8 elementor-widget elementor-widget-heading"
@@ -401,91 +422,5 @@
 
 </div>
 
-<!-- Filter Functionality Script -->
-<script>
-    document.addEventListener('DOMContentLoaded', function () {
-        const searchBtn = document.getElementById('search-btn');
-        const resetBtn = document.getElementById('reset-btn');
-        const searchForm = document.getElementById('property-filter-form');
-        const resultsInfo = document.getElementById('results-info');
-        const noResultsMessage = document.getElementById('no-results-message');
-
-        searchBtn.addEventListener('click', function () {
-            const filters = getFilterValues();
-            applyFilters(filters);
-            displayResultsInfo();
-        });
-
-        resetBtn.addEventListener('click', function () {
-            searchForm.reset();
-            resultsInfo.classList.remove('show');
-            noResultsMessage.style.display = 'none';
-            const allProperties = document.querySelectorAll('.property-card');
-            allProperties.forEach(prop => prop.style.display = '');
-        });
-
-        searchForm.addEventListener('keypress', function (e) {
-            if (e.key === 'Enter') {
-                e.preventDefault();
-                searchBtn.click();
-            }
-        });
-    });
-
-    function getFilterValues() {
-        return {
-            search: document.getElementById('search-keyword').value.toLowerCase(),
-            priceMin: parseFloat(document.getElementById('price-min').value) || 0,
-            priceMax: parseFloat(document.getElementById('price-max').value) || Infinity,
-            location: document.getElementById('location-filter').value.toLowerCase(),
-            propertyType: document.getElementById('property-type-filter').value.toLowerCase(),
-            bedrooms: parseInt(document.getElementById('bedrooms-filter').value) || 0,
-            status: document.getElementById('status-filter').value.toLowerCase()
-        };
-    }
-
-    function applyFilters(filters) {
-        const propertyCards = document.querySelectorAll('.property-card');
-        let visibleCount = 0;
-
-        propertyCards.forEach(card => {
-            if (shouldShowCard(card, filters)) {
-                card.style.display = '';
-                visibleCount++;
-            } else {
-                card.style.display = 'none';
-            }
-        });
-
-        document.getElementById('results-count').textContent = visibleCount;
-        document.getElementById('no-results-message').style.display = visibleCount === 0 ? 'block' : 'none';
-    }
-
-    function shouldShowCard(card, filters) {
-        const cardText = card.textContent.toLowerCase();
-
-        if (filters.search && !cardText.includes(filters.search)) {
-            return false;
-        }
-
-        if (filters.location && !cardText.includes(filters.location)) {
-            return false;
-        }
-
-        if (filters.propertyType && !cardText.includes(filters.propertyType)) {
-            return false;
-        }
-
-        if (filters.status && !cardText.includes(filters.status)) {
-            return false;
-        }
-
-        return true;
-    }
-
-    function displayResultsInfo() {
-        document.getElementById('results-info').classList.add('show');
-    }
-</script>
 
 {% endblock %}
