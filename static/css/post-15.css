@@ -1,0 +1,1358 @@
+.elementor-15 .elementor-element.elementor-element-aa9c7f8 {
+    --display: flex;
+    --flex-direction: column;
+    --flex-wrap: wrap !important;
+    --flex-wrap-mobile: wrap;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 50px;
+    --padding-bottom: 50px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-cc057ce {
+    --display: flex;
+    --min-height: 86vh;
+    --justify-content: center;
+    --overlay-opacity: 0.5;
+    --border-radius: 20px 20px 20px 20px;
+    --padding-top: 150px;
+    --padding-bottom: 150px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-cc057ce:not(.elementor-motion-effects-element-type-background),
+.elementor-15 .elementor-element.elementor-element-cc057ce>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/hero-bg.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-15 .elementor-element.elementor-element-cc057ce::before,
+.elementor-15 .elementor-element.elementor-element-cc057ce>.elementor-background-video-container::before,
+.elementor-15 .elementor-element.elementor-element-cc057ce>.e-con-inner>.elementor-background-video-container::before,
+.elementor-15 .elementor-element.elementor-element-cc057ce>.elementor-background-slideshow::before,
+.elementor-15 .elementor-element.elementor-element-cc057ce>.e-con-inner>.elementor-background-slideshow::before,
+.elementor-15 .elementor-element.elementor-element-cc057ce>.elementor-motion-effects-container>.elementor-motion-effects-layer::before {
+    background-color: var(--e-global-color-astglobalcolor7);
+    --background-overlay: '';
+}
+
+.elementor-15 .elementor-element.elementor-element-b7661da>.elementor-widget-container {
+    padding: 0px 0px 40px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-b7661da {
+    text-align: center;
+}
+
+.elementor-15 .elementor-element.elementor-element-b7661da .elementor-heading-title {
+    color: var(--e-global-color-astglobalcolor5);
+}
+
+.elementor-15 .elementor-element.elementor-element-8a7f37e>.elementor-widget-container {
+    margin: 0px 0px 50px 0px;
+    padding: 0% 12% 0% 12%;
+}
+
+.elementor-15 .elementor-element.elementor-element-8a7f37e {
+    text-align: center;
+}
+
+.elementor-15 .elementor-element.elementor-element-8a7f37e .elementor-heading-title {
+    color: var(--e-global-color-astglobalcolor5);
+}
+
+.elementor-15 .elementor-element.elementor-element-b76fb0e {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --padding-top: 0px;
+    --padding-bottom: 50px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-ad4ad4b {
+    --display: flex;
+    --border-radius: 20px 20px 20px 20px;
+    --padding-top: 100px;
+    --padding-bottom: 100px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-ad4ad4b:not(.elementor-motion-effects-element-type-background),
+.elementor-15 .elementor-element.elementor-element-ad4ad4b>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var(--e-global-color-astglobalcolor5);
+}
+
+.elementor-15 .elementor-element.elementor-element-1fba1c0>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-1fba1c0 {
+    text-align: center;
+}
+
+.elementor-15 .elementor-element.elementor-element-9d0ae85>.elementor-widget-container {
+    padding: 0% 25% 0% 25%;
+}
+
+.elementor-15 .elementor-element.elementor-element-9d0ae85 {
+    text-align: center;
+}
+
+.elementor-15 .elementor-element.elementor-element-9d0ae85 .elementor-heading-title {
+    font-size: 19px;
+    line-height: 1.42em;
+}
+
+.elementor-15 .elementor-element.elementor-element-94cd2e2 {
+    --divider-border-style: solid;
+    --divider-color: var(--e-global-color-astglobalcolor0);
+    --divider-border-width: 1px;
+}
+
+.elementor-15 .elementor-element.elementor-element-94cd2e2>.elementor-widget-container {
+    padding: 36px 0px 10px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-94cd2e2 .elementor-divider-separator {
+    width: 50px;
+    margin: 0 auto;
+    margin-center: 0;
+}
+
+.elementor-15 .elementor-element.elementor-element-94cd2e2 .elementor-divider {
+    text-align: center;
+    padding-block-start: 0px;
+    padding-block-end: 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-0ebff3e {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --gap: 0px 50px;
+    --row-gap: 0px;
+    --column-gap: 50px;
+    --margin-top: 60px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-d3fed14 {
+    --display: flex;
+}
+
+.elementor-15 .elementor-element.elementor-element-5e76b90>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-5e76b90 .elementor-heading-title {
+    color: var(--e-global-color-astglobalcolor0);
+}
+
+.elementor-15 .elementor-element.elementor-element-2d765d4 .elementor-image-box-wrapper {
+    text-align: start;
+}
+
+.elementor-15 .elementor-element.elementor-element-2d765d4 .elementor-image-box-title {
+    margin-bottom: 20px;
+}
+
+.elementor-15 .elementor-element.elementor-element-a188445 {
+    --display: flex;
+}
+
+.elementor-15 .elementor-element.elementor-element-e39a31c>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-e39a31c .elementor-heading-title {
+    color: var(--e-global-color-astglobalcolor0);
+}
+
+.elementor-15 .elementor-element.elementor-element-f546d36 .elementor-image-box-wrapper {
+    text-align: start;
+}
+
+.elementor-15 .elementor-element.elementor-element-f546d36 .elementor-image-box-title {
+    margin-bottom: 20px;
+}
+
+.elementor-15 .elementor-element.elementor-element-e03aeee {
+    --display: flex;
+}
+
+.elementor-15 .elementor-element.elementor-element-00cd950>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-00cd950 .elementor-heading-title {
+    color: var(--e-global-color-astglobalcolor0);
+}
+
+.elementor-15 .elementor-element.elementor-element-177391e .elementor-image-box-wrapper {
+    text-align: start;
+}
+
+.elementor-15 .elementor-element.elementor-element-177391e .elementor-image-box-title {
+    margin-bottom: 20px;
+}
+
+.elementor-15 .elementor-element.elementor-element-8f62544 {
+    --display: flex;
+}
+
+.elementor-15 .elementor-element.elementor-element-d1d8458>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-d1d8458 .elementor-heading-title {
+    color: var(--e-global-color-astglobalcolor0);
+}
+
+.elementor-15 .elementor-element.elementor-element-3f94f08 .elementor-image-box-wrapper {
+    text-align: start;
+}
+
+.elementor-15 .elementor-element.elementor-element-3f94f08 .elementor-image-box-title {
+    margin-bottom: 20px;
+}
+
+.elementor-15 .elementor-element.elementor-element-04c8480 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --padding-top: 0px;
+    --padding-bottom: 50px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-baa9e35 {
+    --display: flex;
+    --padding-top: 50px;
+    --padding-bottom: 50px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-af8cb0f>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-af8cb0f {
+    text-align: center;
+}
+
+.elementor-15 .elementor-element.elementor-element-486ed51>.elementor-widget-container {
+    padding: 0% 25% 0% 25%;
+}
+
+.elementor-15 .elementor-element.elementor-element-486ed51 {
+    text-align: center;
+}
+
+.elementor-15 .elementor-element.elementor-element-486ed51 .elementor-heading-title {
+    font-size: 19px;
+    line-height: 1.42em;
+}
+
+.elementor-15 .elementor-element.elementor-element-f151475 {
+    --divider-border-style: solid;
+    --divider-color: var(--e-global-color-astglobalcolor0);
+    --divider-border-width: 1px;
+}
+
+.elementor-15 .elementor-element.elementor-element-f151475>.elementor-widget-container {
+    padding: 36px 0px 10px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-f151475 .elementor-divider-separator {
+    width: 50px;
+    margin: 0 auto;
+    margin-center: 0;
+}
+
+.elementor-15 .elementor-element.elementor-element-f151475 .elementor-divider {
+    text-align: center;
+    padding-block-start: 0px;
+    padding-block-end: 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-1bb2b83 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --gap: 0px 60px;
+    --row-gap: 0px;
+    --column-gap: 60px;
+    --margin-top: 60px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 0px;
+    --padding-right: 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-6b3eb03 {
+    --display: flex;
+}
+
+.elementor-15 .elementor-element.elementor-element-453e6a6>.elementor-widget-container {
+    margin: 0px 0px 30px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-453e6a6 img {
+    border-radius: 20px 20px 20px 20px;
+}
+
+.elementor-15 .elementor-element.elementor-element-c6231e8>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-c6231e8 .elementor-heading-title {
+    text-transform: uppercase;
+}
+
+.elementor-15 .elementor-element.elementor-element-2ad838d>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-2ad838d .elementor-image-box-wrapper {
+    text-align: start;
+}
+
+.elementor-15 .elementor-element.elementor-element-2ad838d .elementor-image-box-title {
+    margin-bottom: 20px;
+}
+
+.elementor-15 .elementor-element.elementor-element-028d0dd .elementor-heading-title {
+    font-weight: 600;
+    color: var(--e-global-color-astglobalcolor1);
+}
+
+.elementor-15 .elementor-element.elementor-element-780251f {
+    --display: flex;
+}
+
+.elementor-15 .elementor-element.elementor-element-308b2bf>.elementor-widget-container {
+    margin: 0px 0px 30px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-308b2bf img {
+    border-radius: 20px 20px 20px 20px;
+}
+
+.elementor-15 .elementor-element.elementor-element-6767905>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-6767905 .elementor-heading-title {
+    text-transform: uppercase;
+}
+
+.elementor-15 .elementor-element.elementor-element-5275420>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-5275420 .elementor-image-box-wrapper {
+    text-align: start;
+}
+
+.elementor-15 .elementor-element.elementor-element-5275420 .elementor-image-box-title {
+    margin-bottom: 20px;
+}
+
+.elementor-15 .elementor-element.elementor-element-7fc28e9 .elementor-heading-title {
+    font-weight: 600;
+    color: var(--e-global-color-astglobalcolor1);
+}
+
+.elementor-15 .elementor-element.elementor-element-bcdacee {
+    --display: flex;
+}
+
+.elementor-15 .elementor-element.elementor-element-261ed05>.elementor-widget-container {
+    margin: 0px 0px 30px 0px;
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-261ed05 img {
+    border-radius: 20px 20px 20px 20px;
+}
+
+.elementor-15 .elementor-element.elementor-element-d245c09>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-d245c09 .elementor-heading-title {
+    text-transform: uppercase;
+}
+
+.elementor-15 .elementor-element.elementor-element-67b5672>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-67b5672 .elementor-image-box-wrapper {
+    text-align: start;
+}
+
+.elementor-15 .elementor-element.elementor-element-67b5672 .elementor-image-box-title {
+    margin-bottom: 20px;
+}
+
+.elementor-15 .elementor-element.elementor-element-d8901ad .elementor-heading-title {
+    font-weight: 600;
+    color: var(--e-global-color-astglobalcolor1);
+}
+
+.elementor-15 .elementor-element.elementor-element-0abf9f3 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --padding-top: 0px;
+    --padding-bottom: 50px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-56ee636 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: initial;
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --gap: 0px 25px;
+    --row-gap: 0px;
+    --column-gap: 25px;
+    --border-radius: 20px 20px 20px 20px;
+    --padding-top: 80px;
+    --padding-bottom: 80px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-56ee636:not(.elementor-motion-effects-element-type-background),
+.elementor-15 .elementor-element.elementor-element-56ee636>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var(--e-global-color-astglobalcolor5);
+}
+
+.elementor-15 .elementor-element.elementor-element-5a72f40 {
+    --display: flex;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-97c98b2>.elementor-widget-container {
+    padding: 0px 0px 25px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-97c98b2 .elementor-icon-wrapper {
+    text-align: start;
+}
+
+.elementor-15 .elementor-element.elementor-element-97c98b2.elementor-view-stacked .elementor-icon {
+    background-color: var(--e-global-color-astglobalcolor0);
+}
+
+.elementor-15 .elementor-element.elementor-element-97c98b2.elementor-view-framed .elementor-icon,
+.elementor-15 .elementor-element.elementor-element-97c98b2.elementor-view-default .elementor-icon {
+    color: var(--e-global-color-astglobalcolor0);
+    border-color: var(--e-global-color-astglobalcolor0);
+}
+
+.elementor-15 .elementor-element.elementor-element-97c98b2.elementor-view-framed .elementor-icon,
+.elementor-15 .elementor-element.elementor-element-97c98b2.elementor-view-default .elementor-icon svg {
+    fill: var(--e-global-color-astglobalcolor0);
+}
+
+.elementor-15 .elementor-element.elementor-element-97c98b2 .elementor-icon {
+    font-size: 30px;
+}
+
+.elementor-15 .elementor-element.elementor-element-97c98b2 .elementor-icon svg {
+    height: 30px;
+}
+
+.elementor-15 .elementor-element.elementor-element-b9a95a1 {
+    --divider-border-style: solid;
+    --divider-color: var(--e-global-color-astglobalcolor0);
+    --divider-border-width: 1px;
+}
+
+.elementor-15 .elementor-element.elementor-element-b9a95a1>.elementor-widget-container {
+    padding: 25px 0px 35px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-b9a95a1 .elementor-divider-separator {
+    width: 50px;
+    margin: 0 auto;
+    margin-left: 0;
+}
+
+.elementor-15 .elementor-element.elementor-element-b9a95a1 .elementor-divider {
+    text-align: left;
+    padding-block-start: 0px;
+    padding-block-end: 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-4f572c0>.elementor-widget-container {
+    padding: 0px 0px 25px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-4f572c0 {
+    text-align: start;
+}
+
+.elementor-15 .elementor-element.elementor-element-4f572c0 .elementor-heading-title {
+    font-size: 19px;
+    line-height: 1.42em;
+}
+
+.elementor-15 .elementor-element.elementor-element-edea67c {
+    --display: flex;
+    --gap: 25px 0px;
+    --row-gap: 25px;
+    --column-gap: 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-a3c1431 {
+    --display: flex;
+    border-style: solid;
+    --border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    --border-top-width: 1px;
+    --border-right-width: 1px;
+    --border-bottom-width: 1px;
+    --border-left-width: 1px;
+    border-color: #0000001A;
+    --border-color: #0000001A;
+    --border-radius: 20px 20px 20px 20px;
+    --padding-top: 30px;
+    --padding-bottom: 30px;
+    --padding-left: 30px;
+    --padding-right: 30px;
+}
+
+.elementor-15 .elementor-element.elementor-element-a1e0c44>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-a1e0c44 {
+    --e-rating-icon-font-size: 15px;
+    --e-rating-gap: 5px;
+    --e-rating-icon-marked-color: #F0AD4E;
+}
+
+.elementor-15 .elementor-element.elementor-element-0858d21 .elementor-testimonial-wrapper {
+    text-align: start;
+}
+
+.elementor-15 .elementor-element.elementor-element-0858d21 .elementor-testimonial-content {
+    color: var(--e-global-color-astglobalcolor7);
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.42em;
+}
+
+.elementor-15 .elementor-element.elementor-element-0858d21 .elementor-testimonial-name {
+    color: var(--e-global-color-astglobalcolor0);
+    font-size: 15px;
+    text-transform: uppercase;
+    line-height: 1.13em;
+    letter-spacing: 2px;
+}
+
+.elementor-15 .elementor-element.elementor-element-3efcfc5 {
+    --display: flex;
+    border-style: solid;
+    --border-style: solid;
+    border-width: 1px 1px 1px 1px;
+    --border-top-width: 1px;
+    --border-right-width: 1px;
+    --border-bottom-width: 1px;
+    --border-left-width: 1px;
+    border-color: #0000001A;
+    --border-color: #0000001A;
+    --border-radius: 20px 20px 20px 20px;
+    --padding-top: 30px;
+    --padding-bottom: 30px;
+    --padding-left: 30px;
+    --padding-right: 30px;
+}
+
+.elementor-15 .elementor-element.elementor-element-4e2aa1f>.elementor-widget-container {
+    padding: 0px 0px 20px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-4e2aa1f {
+    --e-rating-icon-font-size: 15px;
+    --e-rating-gap: 5px;
+    --e-rating-icon-marked-color: #F0AD4E;
+}
+
+.elementor-15 .elementor-element.elementor-element-f2a01b0 .elementor-testimonial-wrapper {
+    text-align: start;
+}
+
+.elementor-15 .elementor-element.elementor-element-f2a01b0 .elementor-testimonial-content {
+    color: var(--e-global-color-astglobalcolor7);
+    font-size: 19px;
+    font-weight: 400;
+    line-height: 1.42em;
+}
+
+.elementor-15 .elementor-element.elementor-element-f2a01b0 .elementor-testimonial-name {
+    color: var(--e-global-color-astglobalcolor0);
+    font-size: 15px;
+    text-transform: uppercase;
+    line-height: 1.13em;
+    letter-spacing: 2px;
+}
+
+.elementor-15 .elementor-element.elementor-element-e7c1ae7 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --padding-top: 0px;
+    --padding-bottom: 50px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-837e947 {
+    --display: flex;
+    --flex-direction: row;
+    --container-widget-width: calc((1 - var(--container-widget-flex-grow)) * 100%);
+    --container-widget-height: 100%;
+    --container-widget-flex-grow: 1;
+    --container-widget-align-self: stretch;
+    --flex-wrap-mobile: wrap;
+    --justify-content: flex-start;
+    --align-items: stretch;
+    --gap: 0px 25px;
+    --row-gap: 0px;
+    --column-gap: 25px;
+    --border-radius: 20px 20px 20px 20px;
+    --padding-top: 80px;
+    --padding-bottom: 80px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-837e947:not(.elementor-motion-effects-element-type-background),
+.elementor-15 .elementor-element.elementor-element-837e947>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var(--e-global-color-astglobalcolor5);
+}
+
+.elementor-15 .elementor-element.elementor-element-1dc670f {
+    --display: flex;
+}
+
+.elementor-15 .elementor-element.elementor-element-87d31c3 img {
+    width: 848px;
+    height: 600px;
+    border-radius: 10px 10px 10px 10px;
+}
+
+.elementor-15 .elementor-element.elementor-element-7783f7d {
+    --display: flex;
+    --justify-content: center;
+    --padding-top: 0px;
+    --padding-bottom: 0px;
+    --padding-left: 25px;
+    --padding-right: 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-04e13be>.elementor-widget-container {
+    padding: 0px 0px 0px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-4fd2cc7 {
+    --divider-border-style: solid;
+    --divider-color: var(--e-global-color-astglobalcolor0);
+    --divider-border-width: 1px;
+}
+
+.elementor-15 .elementor-element.elementor-element-4fd2cc7>.elementor-widget-container {
+    padding: 30px 0px 40px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-4fd2cc7 .elementor-divider-separator {
+    width: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-4fd2cc7 .elementor-divider {
+    padding-block-start: 0px;
+    padding-block-end: 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-0b4a02c>.elementor-widget-container {
+    padding: 0px 0px 30px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-0b4a02c .elementor-heading-title {
+    font-size: 19px;
+    line-height: 1.42em;
+}
+
+.elementor-15 .elementor-element.elementor-element-c925cf5 {
+    --display: flex;
+    --flex-direction: column;
+    --container-widget-width: 100%;
+    --container-widget-height: initial;
+    --container-widget-flex-grow: 0;
+    --container-widget-align-self: initial;
+    --flex-wrap-mobile: wrap;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 50px;
+    --padding-bottom: 50px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-322f125 {
+    --display: flex;
+    --overlay-opacity: 0.3;
+    --border-radius: 20px 20px 20px 20px;
+    --margin-top: 0px;
+    --margin-bottom: 0px;
+    --margin-left: 0px;
+    --margin-right: 0px;
+    --padding-top: 150px;
+    --padding-bottom: 150px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-322f125:not(.elementor-motion-effects-element-type-background),
+.elementor-15 .elementor-element.elementor-element-322f125>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-image: url("https://websitedemos.net/real-estate-company-04/wp-content/uploads/sites/1484/2023/07/cta.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.elementor-15 .elementor-element.elementor-element-322f125::before,
+.elementor-15 .elementor-element.elementor-element-322f125>.elementor-background-video-container::before,
+.elementor-15 .elementor-element.elementor-element-322f125>.e-con-inner>.elementor-background-video-container::before,
+.elementor-15 .elementor-element.elementor-element-322f125>.elementor-background-slideshow::before,
+.elementor-15 .elementor-element.elementor-element-322f125>.e-con-inner>.elementor-background-slideshow::before,
+.elementor-15 .elementor-element.elementor-element-322f125>.elementor-motion-effects-container>.elementor-motion-effects-layer::before {
+    background-color: var(--e-global-color-astglobalcolor7);
+    --background-overlay: '';
+}
+
+.elementor-15 .elementor-element.elementor-element-27a6a9b {
+    --display: flex;
+    --border-radius: 20px 20px 20px 20px;
+    --padding-top: 75px;
+    --padding-bottom: 50px;
+    --padding-left: 50px;
+    --padding-right: 50px;
+}
+
+.elementor-15 .elementor-element.elementor-element-27a6a9b:not(.elementor-motion-effects-element-type-background),
+.elementor-15 .elementor-element.elementor-element-27a6a9b>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+    background-color: var(--e-global-color-astglobalcolor5);
+}
+
+.elementor-15 .elementor-element.elementor-element-b9d3015>.elementor-widget-container {
+    padding: 0px 0px 25px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-b9d3015 {
+    text-align: center;
+}
+
+.elementor-15 .elementor-element.elementor-element-b9d3015 .elementor-heading-title {
+    text-transform: uppercase;
+    color: var(--e-global-color-astglobalcolor7);
+}
+
+.elementor-15 .elementor-element.elementor-element-7c0f83c>.elementor-widget-container {
+    padding: 0px 0px 36px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-7c0f83c {
+    text-align: center;
+}
+
+.elementor-15 .elementor-element.elementor-element-4f0fdf1 {
+    --divider-border-style: solid;
+    --divider-color: var(--e-global-color-astglobalcolor0);
+    --divider-border-width: 1px;
+}
+
+.elementor-15 .elementor-element.elementor-element-4f0fdf1>.elementor-widget-container {
+    padding: 0px 0px 36px 0px;
+}
+
+.elementor-15 .elementor-element.elementor-element-4f0fdf1 .elementor-divider-separator {
+    width: 50px;
+    margin: 0 auto;
+    margin-center: 0;
+}
+
+.elementor-15 .elementor-element.elementor-element-4f0fdf1 .elementor-divider {
+    text-align: center;
+    padding-block-start: 0px;
+    padding-block-end: 0px;
+}
+
+@media(max-width:1024px) {
+    .elementor-15 .elementor-element.elementor-element-aa9c7f8 {
+        --padding-top: 40px;
+        --padding-bottom: 40px;
+        --padding-left: 25px;
+        --padding-right: 25px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-cc057ce {
+        --min-height: 80vh;
+        --padding-top: 100px;
+        --padding-bottom: 100px;
+        --padding-left: 32px;
+        --padding-right: 32px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-8a7f37e>.elementor-widget-container {
+        margin: 0px 0px 30px 0px;
+        padding: 0px 10px 0px 10px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-8c65a97 .elementor-button {
+        font-size: 14px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-b76fb0e {
+        --padding-top: 0px;
+        --padding-bottom: 40px;
+        --padding-left: 25px;
+        --padding-right: 25px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-ad4ad4b {
+        --padding-top: 40px;
+        --padding-bottom: 40px;
+        --padding-left: 32px;
+        --padding-right: 32px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-1fba1c0>.elementor-widget-container {
+        margin: 0px 0px 20px 0px;
+        padding: 0% 10% 0% 10%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-9d0ae85>.elementor-widget-container {
+        padding: 0% 10% 0% 10%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-0ebff3e {
+        --gap: 30px 0px;
+        --row-gap: 30px;
+        --column-gap: 0px;
+        --flex-wrap: wrap;
+        --margin-top: 40px;
+        --margin-bottom: 0px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-d3fed14 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 60px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-a188445 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 60px;
+        --padding-right: 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-e03aeee {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 60px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-8f62544 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 60px;
+        --padding-right: 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-04c8480 {
+        --padding-top: 0px;
+        --padding-bottom: 40px;
+        --padding-left: 25px;
+        --padding-right: 25px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-baa9e35 {
+        --padding-top: 40px;
+        --padding-bottom: 40px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-486ed51>.elementor-widget-container {
+        padding: 0% 10% 0% 10%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-1bb2b83 {
+        --gap: 0px 30px;
+        --row-gap: 0px;
+        --column-gap: 30px;
+        --margin-top: 40px;
+        --margin-bottom: 0px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-0abf9f3 {
+        --padding-top: 0px;
+        --padding-bottom: 40px;
+        --padding-left: 25px;
+        --padding-right: 25px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-56ee636 {
+        --padding-top: 32px;
+        --padding-bottom: 32px;
+        --padding-left: 32px;
+        --padding-right: 32px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-5a72f40 {
+        --margin-top: 0px;
+        --margin-bottom: 0px;
+        --margin-left: 0px;
+        --margin-right: 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-a3c1431 {
+        --padding-top: 25px;
+        --padding-bottom: 25px;
+        --padding-left: 25px;
+        --padding-right: 25px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-3efcfc5 {
+        --padding-top: 25px;
+        --padding-bottom: 25px;
+        --padding-left: 25px;
+        --padding-right: 25px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-e7c1ae7 {
+        --padding-top: 0px;
+        --padding-bottom: 40px;
+        --padding-left: 25px;
+        --padding-right: 25px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-837e947 {
+        --padding-top: 32px;
+        --padding-bottom: 32px;
+        --padding-left: 32px;
+        --padding-right: 32px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-87d31c3 img {
+        width: 310px;
+        height: 219px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-c925cf5 {
+        --padding-top: 0px;
+        --padding-bottom: 40px;
+        --padding-left: 25px;
+        --padding-right: 25px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-322f125 {
+        --padding-top: 80px;
+        --padding-bottom: 80px;
+        --padding-left: 64px;
+        --padding-right: 64px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-27a6a9b {
+        --padding-top: 50px;
+        --padding-bottom: 25px;
+        --padding-left: 50px;
+        --padding-right: 50px;
+    }
+}
+
+@media(max-width:767px) {
+    .elementor-15 .elementor-element.elementor-element-aa9c7f8 {
+        --padding-top: 20px;
+        --padding-bottom: 30px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-cc057ce {
+        --padding-top: 100px;
+        --padding-bottom: 80px;
+        --padding-left: 24px;
+        --padding-right: 24px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-8a7f37e>.elementor-widget-container {
+        margin: 0px 0px 20px 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-b76fb0e {
+        --padding-top: 0px;
+        --padding-bottom: 30px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-ad4ad4b {
+        --gap: 0px 0px;
+        --row-gap: 0px;
+        --column-gap: 0px;
+        --padding-top: 40px;
+        --padding-bottom: 40px;
+        --padding-left: 15px;
+        --padding-right: 15px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-1fba1c0 {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-1fba1c0>.elementor-widget-container {
+        margin: 0px 0px 20px 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-9d0ae85>.elementor-widget-container {
+        padding: 0% 0% 0% 0%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-9d0ae85 .elementor-heading-title {
+        font-size: 16px;
+        line-height: 1.37em;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-d3fed14 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-a188445 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-e03aeee {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-8f62544 {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-04c8480 {
+        --padding-top: 0px;
+        --padding-bottom: 30px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-486ed51>.elementor-widget-container {
+        padding: 0px 9px 0px 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-486ed51 .elementor-heading-title {
+        font-size: 16px;
+        line-height: 1.37em;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-1bb2b83 {
+        --gap: 30px 0px;
+        --row-gap: 30px;
+        --column-gap: 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-453e6a6 img {
+        width: 378px;
+        height: 224px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-308b2bf img {
+        width: 378px;
+        height: 224px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-261ed05 img {
+        width: 378px;
+        height: 224px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-0abf9f3 {
+        --padding-top: 0px;
+        --padding-bottom: 30px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-56ee636 {
+        --gap: 40px 0px;
+        --row-gap: 40px;
+        --column-gap: 0px;
+        --padding-top: 20px;
+        --padding-bottom: 20px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-4f572c0 .elementor-heading-title {
+        font-size: 16px;
+        line-height: 1.37em;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-e7c1ae7 {
+        --padding-top: 0px;
+        --padding-bottom: 30px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-837e947 {
+        --gap: 40px 0px;
+        --row-gap: 40px;
+        --column-gap: 0px;
+        --padding-top: 20px;
+        --padding-bottom: 20px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-87d31c3 img {
+        width: 345px;
+        height: 244px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-7783f7d {
+        --padding-top: 0px;
+        --padding-bottom: 0px;
+        --padding-left: 0px;
+        --padding-right: 0px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-0b4a02c .elementor-heading-title {
+        font-size: 16px;
+        line-height: 1.38em;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-c925cf5 {
+        --padding-top: 30px;
+        --padding-bottom: 30px;
+        --padding-left: 20px;
+        --padding-right: 20px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-322f125 {
+        --padding-top: 64px;
+        --padding-bottom: 64px;
+        --padding-left: 15px;
+        --padding-right: 15px;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-27a6a9b {
+        --padding-top: 35px;
+        --padding-bottom: 10px;
+        --padding-left: 35px;
+        --padding-right: 35px;
+    }
+}
+
+@media(min-width:768px) {
+    .elementor-15 .elementor-element.elementor-element-d3fed14 {
+        --width: 25%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-a188445 {
+        --width: 25%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-e03aeee {
+        --width: 25%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-8f62544 {
+        --width: 25%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-6b3eb03 {
+        --width: 33.33%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-780251f {
+        --width: 33.33%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-bcdacee {
+        --width: 33.33%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-5a72f40 {
+        --width: 47.5%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-edea67c {
+        --width: 52.7%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-1dc670f {
+        --width: 49.7%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-7783f7d {
+        --width: 50.3%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-322f125 {
+        --content-width: 1000px;
+    }
+}
+
+@media(max-width:1024px) and (min-width:768px) {
+    .elementor-15 .elementor-element.elementor-element-d3fed14 {
+        --width: 50%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-a188445 {
+        --width: 50%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-e03aeee {
+        --width: 50%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-8f62544 {
+        --width: 50%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-1dc670f {
+        --width: 49%;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-7783f7d {
+        --width: 51%;
+    }
+}
+
+@media(min-width:1025px) {
+
+    .elementor-15 .elementor-element.elementor-element-cc057ce:not(.elementor-motion-effects-element-type-background),
+    .elementor-15 .elementor-element.elementor-element-cc057ce>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+        background-attachment: scroll;
+    }
+
+    .elementor-15 .elementor-element.elementor-element-322f125:not(.elementor-motion-effects-element-type-background),
+    .elementor-15 .elementor-element.elementor-element-322f125>.elementor-motion-effects-container>.elementor-motion-effects-layer {
+        background-attachment: scroll;
+    }
+}
+
+
+.elementor-element-1bb2b83 {
+    display: flex;
+    flex-wrap: wrap;
+    column-gap: 24px;
+    row-gap: 24px;
+}
+
+.elementor-element-1bb2b83 > .elementor-element {
+    flex: 0 0 calc((100% - 48px) / 3);
+    max-width: calc((100% - 48px) / 3);
+}
+
+@media (max-width: 1024px) {
+    .elementor-element-1bb2b83 > .elementor-element {
+        flex-basis: calc((100% - 24px) / 2);
+        max-width: calc((100% - 24px) / 2);
+    }
+}
+
+@media (max-width: 767px) {
+    .elementor-element-1bb2b83 > .elementor-element {
+        flex-basis: 100%;
+        max-width: 100%;
+    }
+}
