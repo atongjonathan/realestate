@@ -41,6 +41,7 @@ INSTALLED_APPS = [
 
     'corsheaders',
     'app',
+    'import_export',
 ]
 
 MIDDLEWARE = [
