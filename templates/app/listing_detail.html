@@ -1579,11 +1579,19 @@ img {
                             <div>
 
                                 <span class="detail-label">
-                                    Bedrooms
+                                    Bedroom (s)
                                 </span>
 
                                 <span class="detail-value">
-                                    {{ listing.bedrooms|default:"—" }}
+                                    {% if listing.bedrooms %}
+                                        {% if listing.bedrooms == 1 %}
+                                            Studio
+                                        {% else %}
+                                            {{ listing.bedrooms|default:"—" }}
+                                        {% endif %}
+                                    {% else %}
+                                        {{ listing.bedrooms|default:"—" }}
+                                    {% endif %} 
                                 </span>
 
                             </div>
@@ -1892,12 +1900,22 @@ img {
 
                         <i class="fa-solid fa-bed"></i>
 
-                        {{ listing.bedrooms|default:"—" }}
+                         {% if listing.bedrooms %}
+                                        {% if listing.bedrooms == 1 %}
+                                            Studio
+                                        {% else %}
+                                            {{ listing.bedrooms|default:"—" }}
+                                        {% endif %}
+                                    {% else %}
+                                        {{ listing.bedrooms|default:"—" }}
+                                    {% endif %} 
 
                     </div>
 
                     <div class="stat-label">
+                        {% if listing.bedrooms != 1 %}
                         Bedrooms
+                        {% endif %}
                     </div>
 
                 </div>
@@ -2033,7 +2051,7 @@ img {
 
 
                 <a
-                    href="tel:+254700123456"
+                    href="tel:+254739101811"
                     class="btn btn-outline">
 
                     <i class="fa-solid fa-phone"></i>
@@ -2044,7 +2062,7 @@ img {
 
 
                 <a
-                    href="https://wa.me/254700123456"
+                    href="https://wa.me/254739101811"
                     class="btn btn-outline"
                     target="_blank"
                     rel="noopener noreferrer">
@@ -2110,20 +2128,20 @@ img {
             <div class="contact-info">
 
 
-                <a href="tel:+254700123456">
+                <a href="tel:+254739101811">
 
                     <i class="fa-solid fa-phone"></i>
 
-                    +254 700 123 456
+                    +254 739 101 811
 
                 </a>
 
 
-                <a href="mailto:info@dreamhomes.co.ke">
+                <a href="mailto:info@popotelistings.co.ke">
 
                     <i class="fa-regular fa-envelope"></i>
 
-                    info@dreamhomes.co.ke
+                    info@popotelistings.co.ke
 
                 </a>
 
